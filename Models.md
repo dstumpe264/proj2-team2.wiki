@@ -14,3 +14,11 @@
   * Rating
   * Reviews
   * number of owners
+
+* Review
+
+  * Title
+  * User
+  * Game
+  * Text
+  * Rating
